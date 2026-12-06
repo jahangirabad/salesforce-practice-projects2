@@ -1,11 +1,14 @@
 <template>
     <lightning-card title="Gym Check-In Console">  
-        <lightning-input type="search" label="Search Member" name="searchMember">
-           
-        </lightning-input>
+        <lightning-combobox 
+         name="memberType" 
+         label="Member Type" 
+         placeholder="Select Member Type"
+         options={memberTypeOptions}
+         value={selectedMemberType} 
+         onchange={handleMemberTypeChange}>
+         </lightning-combobox>
 
-            just checking
-            checked...
-        </lightning-input>
+
     </lightning-card>
 </template>
